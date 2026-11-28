@@ -1,0 +1,1 @@
+import{t as e}from"./newsletterController.0pV8XIGn.js";e();
