@@ -1,0 +1,1 @@
+import{t as e}from"./newsletterController.1Z5whidm.js";e();
